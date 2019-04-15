@@ -1,9 +1,12 @@
-<pre><code>function factorial(n) {
+<details><summery>fact()</summery>
+<div><pre><code>function factorial(n) {
   return n ? n * factorial(n - 1) : 1;
 }
 
 alert( factorial(5) ); // 120
-</code></pre>
+</code></pre></div>
+</details>
+
 <details>
 <summary>В чем разница между AngularJS и Angular?</summary>
 <div>
