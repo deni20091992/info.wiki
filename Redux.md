@@ -1,7 +1,8 @@
-<pre><code>nvm use 4.4.0
-npm install gulp-cli -g
-nvm use 0.10.33
-npm install gulp-cli -g
+<pre><code>function factorial(n) {
+  return n ? n * factorial(n - 1) : 1;
+}
+
+alert( factorial(5) ); // 120
 </code></pre>
 <details>
 <summary>В чем разница между AngularJS и Angular?</summary>
