@@ -1,8 +1,7 @@
-<details><summery>fact()</summery>
+<details><summary>fact()</summary>
 <div><pre><code>function factorial(n) {
   return n ? n * factorial(n - 1) : 1;
 }
-
 alert( factorial(5) ); // 120
 </code></pre></div>
 </details>
