@@ -14,5 +14,6 @@
 <div><pre><code>
    au new - (создание нового проекта)
    au run - (запуск проекта)
+   
 </code></pre></div>
 </details>
